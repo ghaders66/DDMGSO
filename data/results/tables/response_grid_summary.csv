@@ -1,0 +1,3 @@
+case,nodes,valid,rejected,FS_centre,FS_minimum,depth_triplets,roughness_median,roughness_p90
+A,441,269,172,1.03087,1.03087,227,0.0027,0.0108
+B,441,44,397,1.14607,1.14607,17,0.0329,0.0757

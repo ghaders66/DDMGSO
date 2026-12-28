@@ -1,0 +1,11 @@
+comparison,A12,p,p_holm
+joint prior vs slope prior,0.45,0.580,1.000
+joint prior vs kinetic I,0.46,0.687,1.000
+joint prior vs kinetic II,0.50,0.994,1.000
+joint prior vs PSO,0.56,0.569,1.000
+slope prior vs kinetic I,0.53,0.777,1.000
+slope prior vs kinetic II,0.56,0.510,1.000
+slope prior vs PSO,0.62,0.213,1.000
+kinetic I vs kinetic II,0.55,0.616,1.000
+kinetic I vs PSO,0.60,0.290,1.000
+kinetic II vs PSO,0.55,0.584,1.000

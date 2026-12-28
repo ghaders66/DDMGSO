@@ -1,0 +1,6 @@
+search,improved,median_pct,min_pct,max_pct,spearman_search_refined
+joint prior,20/20,30.3,6.0,52.4,0.66
+slope prior,20/20,39.8,5.1,60.9,0.47
+kinetic I,20/20,34.1,6.0,53.7,0.40
+kinetic II,20/20,34.2,9.7,53.7,0.46
+PSO,20/20,30.2,10.6,53.3,0.57

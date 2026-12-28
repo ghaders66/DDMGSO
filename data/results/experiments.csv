@@ -1,0 +1,32 @@
+case,configuration,stage,start_configuration,study_folder,method_in_logs,runs,budget
+A study region,D-DMGSO 300,search,,slide3pf_nurbs11_B300,dendrite_slope_sb3_core_exp,20,300
+A study region,D-DMGSO 600,search,,slide3pf_nurbs11_B600,dendrite_slope_sb3_core_exp,20,600
+A study region,D-DMGSO 3000,search,,slide3pf_nurbs11_B3000,dendrite_slope_sb3_core_exp,20,3000
+A study region,"D-DMGSO 600, no seed expansion",search,,slide3pf_nurbs11_B600,dendrite_slope_sb3_core,20,600
+A study region,"D-DMGSO 600, no SB3",search,,slide3pf_nurbs11_B600,abl_no_sb3,20,600
+A study region,"D-DMGSO 600, no prior",search,,slide3pf_nurbs11_B600,abl_no_prior,20,600
+A study region,PSO 600,search,,slide3pf_nurbs11_B600,pso20,20,600
+A study region,D-DMGSO 300 + LR4 1300,refinement,D-DMGSO 300,slide3_refine_base_core_exp_B300_multi_B1300,lr_coarse_fine,20,1300
+A study region,D-DMGSO 600 + LR4 1000,refinement,D-DMGSO 600,slide3_refine_base_core_exp_B600_multi_B1000,lr_coarse_fine,20,1000
+A study region,D-DMGSO 600 + LR4 2400,refinement,D-DMGSO 600,slide3_refine_base_core_exp_B600_multi_B2400,lr_coarse_fine,20,2400
+A study region,D-DMGSO 3000 + LR4 1000,refinement,D-DMGSO 3000,slide3_refine_base_core_exp_B3000_multi_B1000,lr_coarse_fine,20,1000
+A study region,PSO 600 + LR4 1000,refinement,PSO 600,slide3_refine_base_pso_B600_multi_B1000,lr_coarse_fine,20,1000
+A whole pit,census 1000,search,,slide3pf_nurbs11full_B1000,dendrite_census_tgt,10,1000
+A whole pit,census 3000,search,,slide3pf_nurbs11full_B3000,dendrite_census_tgt,10,3000
+A whole pit,PSO 3000,search,,slide3pf_nurbs11full_B3000,pso20,10,3000
+A whole pit,census 1000 + LR4 1000,refinement,census 1000,slide3_refine_base_tgt_full_B1000_multi_B1000,lr_coarse_fine,10,1000
+A whole pit,census 3000 + LR4 1000,refinement,census 3000,slide3_refine_base_tgt_full_B3000_multi_B1000,lr_coarse_fine,10,1000
+B,joint prior 600,search,,slide3pf_nurbs11_m1s_B600,dendrite_jnt_sb3_core_exp,20,600
+B,joint prior 600 + LR4 1000,refinement,joint prior 600,slide3_refine_base_jnt_m1s_B600_multi_B1000,lr_coarse_fine,20,1000
+B,slope prior 600,search,,slide3pf_nurbs11_m1s_B600,dendrite_slope_sb3_core_exp,20,600
+B,slope prior 600 + LR4 1000,refinement,slope prior 600,slide3_refine_base_slope_m1s_B600_multi_B1000,lr_coarse_fine,20,1000
+B,kinetic I 600,search,,slide3pf_nurbs11_m1s_B600,dendrite_kin_sb3_core_exp,20,600
+B,kinetic I 600 + LR4 1000,refinement,kinetic I 600,slide3_refine_base_kin_m1s_B600_multi_B1000,lr_coarse_fine,20,1000
+B,kinetic II 600,search,,slide3pf_nurbs11_m1s_B600,dendrite_kin2_sb3_core_exp,20,600
+B,kinetic II 600 + LR4 1000,refinement,kinetic II 600,slide3_refine_base_kin2_m1s_B600_multi_B1000,lr_coarse_fine,20,1000
+B,PSO 600,search,,slide3pf_nurbs11_m1s_B600,pso20,20,600
+B,PSO 600 + LR4 1000,refinement,PSO 600,slide3_refine_base_pso_m1s_B600_multi_B1000,lr_coarse_fine,20,1000
+B,"five surfaces + LR4 1000, no bend limit",bend study,,slide3_refine_base_best5_m1s_multi_B1000,lr_coarse_fine,5,1000
+B,"five surfaces + LR4 1000, bend <= 50 deg",bend study,,slide3_refine_base_best5_m1s_multi_bend50_B1000,lr_coarse_fine,5,1000
+B,"five surfaces + LR4 1000, bend <= 35 deg",bend study,,slide3_refine_base_best5_m1s_multi_bend35_B1000,lr_coarse_fine,5,1000
+B,"five surfaces + LR4 1000, bend <= 25 deg",bend study,,slide3_refine_base_best5_m1s_multi_bend25_B1000,lr_coarse_fine,5,1000

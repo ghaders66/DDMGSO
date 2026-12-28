@@ -1,0 +1,9 @@
+search,run_id,rank_of_search_FS,FS_search,FS_after_LR4
+joint prior,4,1,1.5682,1.2053
+joint prior,5,2,1.6692,1.3331
+slope prior,1,3,2.2849,1.3365
+kinetic I,4,1,1.5470,1.1461
+kinetic II,1,11,2.6002,1.2461
+kinetic II,4,1,1.5470,1.1461
+PSO,8,2,1.7618,1.1970
+PSO,13,1,1.6337,1.2661

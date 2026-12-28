@@ -1,0 +1,6 @@
+case,first,second,A12,p
+A study region,D-DMGSO 600,PSO 600,0.50,0.9863
+A study region,D-DMGSO 600 + LR4 1000,PSO 600 + LR4 1000,0.52,0.8184
+A study region,D-DMGSO 600 + LR4 1000,PSO 600,0.83,0.0002
+A whole pit,census 3000,PSO 3000,0.98,0.0001
+A whole pit,census 3000 + LR4 1000,PSO 3000,0.99,0.0001
