@@ -1,0 +1,44 @@
+{
+  "title": "D-DMGSO with LR4 refinement: code and data for three-dimensional critical slip surfaces in open-pit slopes",
+  "upload_type": "software",
+  "description": "<p>Code, run logs and processed data of the article “Search briefly, refine early: a deterministic memory-guided optimiser for 3D critical slip surfaces in open-pit slopes” (submitted to Results in Engineering).</p><p>The record contains the dendritic memory-guided search D-DMGSO, the coarse-to-fine refinement LR4 of NURBS slip surfaces, the geometric screening, the geology-informed priors, the coupling with Rocscience Slide3, the results of all 510 runs, the response grids, the kinetic screening of Case Study B, the critical slip surfaces, and the scripts that produce the result tables and figures. The Slide3 model files are not included.</p><p>Code: MIT licence. Data and run logs: Creative Commons Attribution 4.0 International.</p>",
+  "creators": [
+    {
+      "name": "Saadati, Ghader",
+      "affiliation": "University of Innsbruck",
+      "orcid": "0000-0002-2678-9084"
+    },
+    {
+      "name": "Mohebbi Najm Abad, Javad",
+      "affiliation": "Islamic Azad University, Quchan Branch",
+      "orcid": "0000-0002-6614-538X"
+    },
+    {
+      "name": "Javankhoshdel, Sina",
+      "affiliation": "Queen's University; Rocscience Inc.",
+      "orcid": "0000-0002-5943-2700"
+    },
+    {
+      "name": "Mohebbi, Mohammadreza",
+      "affiliation": "FH Kufstein Tirol",
+      "orcid": "0000-0001-9713-7211"
+    },
+    {
+      "name": "Schneider-Muntau, Barbara",
+      "affiliation": "University of Innsbruck",
+      "orcid": "0000-0001-5947-9181"
+    }
+  ],
+  "keywords": [
+    "3D slope stability",
+    "critical slip surface",
+    "open-pit slopes",
+    "derivative-free optimisation",
+    "limit equilibrium",
+    "deterministic optimisation",
+    "NURBS"
+  ],
+  "license": "MIT",
+  "version": "1.0.0",
+  "language": "eng"
+}

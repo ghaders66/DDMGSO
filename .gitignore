@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+/model_data/
+/results/
+/slide3_batches/
+/outputs/
+/_tmp/

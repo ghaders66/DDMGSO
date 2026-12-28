@@ -1,0 +1,49 @@
+cff-version: 1.2.0
+message: "If you use this software or these data, please cite the article and this record."
+title: "D-DMGSO with LR4 refinement: code and data for three-dimensional critical slip surfaces in open-pit slopes"
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: Saadati
+    given-names: Ghader
+    affiliation: "University of Innsbruck"
+    orcid: "https://orcid.org/0000-0002-2678-9084"
+  - family-names: Mohebbi Najm Abad
+    given-names: Javad
+    affiliation: "Islamic Azad University, Quchan Branch"
+    orcid: "https://orcid.org/0000-0002-6614-538X"
+  - family-names: Javankhoshdel
+    given-names: Sina
+    affiliation: "Queen's University; Rocscience Inc."
+    orcid: "https://orcid.org/0000-0002-5943-2700"
+  - family-names: Mohebbi
+    given-names: Mohammadreza
+    affiliation: "FH Kufstein Tirol"
+    orcid: "https://orcid.org/0000-0001-9713-7211"
+  - family-names: Schneider-Muntau
+    given-names: Barbara
+    affiliation: "University of Innsbruck"
+    orcid: "https://orcid.org/0000-0001-5947-9181"
+keywords:
+  - 3D slope stability
+  - critical slip surface
+  - open-pit slopes
+  - derivative-free optimisation
+  - limit equilibrium
+  - deterministic optimisation
+preferred-citation:
+  type: article
+  title: "Search briefly, refine early: a deterministic memory-guided optimiser for 3D critical slip surfaces in open-pit slopes"
+  authors:
+    - family-names: Saadati
+      given-names: Ghader
+    - family-names: Mohebbi Najm Abad
+      given-names: Javad
+    - family-names: Javankhoshdel
+      given-names: Sina
+    - family-names: Mohebbi
+      given-names: Mohammadreza
+    - family-names: Schneider-Muntau
+      given-names: Barbara
+  journal: "Results in Engineering"
+  notes: "Submitted manuscript"
