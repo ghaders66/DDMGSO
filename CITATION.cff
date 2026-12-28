@@ -2,6 +2,8 @@ cff-version: 1.2.0
 message: "If you use this software or these data, please cite the article and this record."
 title: "D-DMGSO with LR4 refinement: code and data for three-dimensional critical slip surfaces in open-pit slopes"
 version: 1.0.0
+doi: 10.5281/zenodo.25716702
+repository-code: "https://github.com/ghaders66/DDMGSO"
 license: MIT
 authors:
   - family-names: Saadati

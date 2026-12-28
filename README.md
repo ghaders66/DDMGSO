@@ -23,8 +23,9 @@ build 3.037).
 | `tests/` | determinism tests and comparison of code versions |
 
 The run logs contain every proposed surface with its decision vector, outcome and FS (about 0.7 GB
-unpacked). They are deposited as `evaluation_logs.zip` in the Zenodo record of this repository. Unpacked
-into the repository root, the archive creates the folders `results/` and `slide3_batches/`.
+unpacked). They are deposited as `evaluation_logs.zip` in the Zenodo record of this repository
+(<https://doi.org/10.5281/zenodo.25716702>). Unpacked into the repository root, the archive creates the
+folders `results/` and `slide3_batches/`.
 
 ## Methods and code
 
@@ -125,7 +126,11 @@ Code: MIT licence (`LICENSE`). Data and run logs: Creative Commons Attribution 4
 
 ## Citation
 
-Please cite the article and the archived version of this repository (`CITATION.cff`).
+Please cite the article and the archived version of this repository (`CITATION.cff`):
+
+> Saadati, G., Mohebbi Najm Abad, J., Javankhoshdel, S., Mohebbi, M., Schneider-Muntau, B. (2026).
+> D-DMGSO with LR4 refinement: code and data for three-dimensional critical slip surfaces in open-pit
+> slopes (version 1.0.0). Zenodo. <https://doi.org/10.5281/zenodo.25716702>
 
 ## References
 
